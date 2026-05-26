@@ -1,16 +1,42 @@
 ## Hi there 👋
 
-<!--
-**Amine00926/Amine00926** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student from Tunisia with a strong interest in computer science and software development building my foundations step by step.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Current Learning
+* **Harvard's CS50:** Currently taking the Introduction to Computer Science course to build a solid foundation.
+* **Programming Fundamentals:** Learning core programming concepts and practicing Python.
+* **Problem Solving:** Actively improving logical thinking and algorithmic skills.
+
+---
+
+### 💻 Current Focus
+* Solving coding exercises to apply what I learn.
+* Building consistency through regular practice.
+* Developing foundational projects that match my current level.
+
+---
+
+### 🛠️ Tools & Technologies
+* **Editor:** VS Code  
+* **Language:** Python  
+* **Version Control:** Git & GitHub (tracking exercises, projects, and learning progress)
+
+---
+
+### 🎯 Goals
+* Strengthen fundamental computer science concepts.
+* Learn additional programming languages over time.
+* Apply problem-solving through practice and projects while building consistency.
+* Apply knowledge to real-world inspired problems.
+
+---
+
+### 📫 How to Reach Me
+* My GitHub profile is the main place to follow my progress and work.
+
+---
+
+### ⚡ Fun Fact
+* I learn best by experimenting and understanding how things work from the inside out, rather than memorizing.
